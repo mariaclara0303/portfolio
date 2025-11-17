@@ -1,0 +1,40 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #81a3f4;
+  text-align: center;
+  margin-top: 50px;
+}
+
+h1 {
+  color: #051346;
+}
+
+#palavra {
+  font-size: 28px;
+  letter-spacing: 10px;
+  margin-bottom: 20px;
+}
+
+#mensagem {
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #929daa;
+  color: rgb(1, 2, 41);
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #3d6ea7;
+}
+
+#letras button {
+  width: 35px;
+}
